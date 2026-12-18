@@ -1,0 +1,7 @@
+/target/
+
+# Configurazioni con credenziali: non vanno nel repository.
+# db.properties e' gia' tracciato: per toglierlo davvero serve
+#     git rm --cached src/main/resources/config/db.properties
+src/main/resources/config/db.properties
+src/main/resources/config/api.properties
